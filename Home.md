@@ -11,6 +11,7 @@ CubeMX is becoming quite useful tool for STM32 users. AlAlthough ST announced th
     ```
     java -jar SetupSTM32CubeMX-x.x.x.exe
     ```
+
 3. After installation you can run CubeMX by typing this command:
     ```
     java -jar STM32CubeMX.exe"
