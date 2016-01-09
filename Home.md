@@ -6,6 +6,6 @@ CubeMX is becoming quite useful tool for STM32 users. AlAlthough ST announced th
 1. First of all you need to download the latest CubeMX package ftom STM web site:
 
 
-http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1743/PF259242?sc=microxplorer
+    http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1743/PF259242?sc=microxplorer
 
 java -jar SetupSTM32CubeMX-4.3.0.exe
