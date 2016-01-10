@@ -13,7 +13,7 @@ CubeMX is becoming quite useful tool for STM32 users. Here is quick guide how to
 
 If everything went good you should see this:
 
-![](http://pl.tinypic.com/view.php?pic=28bfblx&s=9)
+![Project screen](http://i63.tinypic.com/28bfblx.jpg)
 
 
 In this tutorial i will use 
