@@ -1,7 +1,7 @@
 ### Using STM32CubeMX on Linux
 ***
 
-CubeMX is becoming quite useful tool for STM32 users. AlAlthough ST announced that they will release Linux version, they have only beta ver
+CubeMX is becoming quite useful tool for STM32 users. Here is quick guide how to generate project and compile it using gcc and openOCD.
 
 1. First of all you need to download the latest CubeMX package ftom STM web site:
 
@@ -9,5 +9,13 @@ CubeMX is becoming quite useful tool for STM32 users. AlAlthough ST announced th
 
 2. To run installer just type java command:```java -jar SetupSTM32CubeMX-x.x.x.exe```
 
-3. After installation you can run CubeMX by typing this command:```java -jar STM32CubeMX.exe"```
+3. After installation you can run CubeMX by typing this command:```java -jar STM32CubeMX.exe```
+
+If everything went good you should see this:
+
+![](http://pl.tinypic.com/view.php?pic=28bfblx&s=9)
+
+
+In this tutorial i will use 
+
 
