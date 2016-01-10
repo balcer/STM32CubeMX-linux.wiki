@@ -21,3 +21,4 @@ If everything went good you should see this:
 In this guide I was using:
 * Fedora 22
 * openjdk version "1.8.0_60"
+* Python 2.7.10
