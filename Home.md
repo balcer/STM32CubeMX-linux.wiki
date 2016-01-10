@@ -13,9 +13,6 @@ CubeMX is becoming quite useful tool for STM32 users. Here is quick guide how to
 
 4. After installation you can run CubeMX by typing this command: ```java -jar STM32CubeMX.exe```.
 
-In this guide I was using:
-
-
 If everything went good you should see this:
 
 ![Project screen](http://i63.tinypic.com/28bfblx.jpg)
