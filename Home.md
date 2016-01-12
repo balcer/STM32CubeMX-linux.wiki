@@ -1,7 +1,7 @@
 ### Using STM32CubeMX on Linux
 ***
 
-CubeMX is becoming quite useful tool for STM32 users. Here is quick guide how to generate project and compile it using gcc and openOCD. 
+CubeMX is becoming quite useful tool for STM32 users. Here is quick guide how to generate projec, compile it using gcc and flash it to MCU using openOCD. 
 
 1. First you need to download the latest CubeMX package from STM web site:
 
