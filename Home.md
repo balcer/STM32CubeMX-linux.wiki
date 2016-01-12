@@ -21,9 +21,9 @@ In this tutorial I will use STM32F3Discovery board (MB1035B) with STM32F303VCT6 
 
 ![](http://www.st.com/st-web-ui/static/active/en/fragment/product_related/rpn_information/board_photo/stm32f3discovery.jpg)
 
-5.Click new project and pick STM32F303VCT6 MCU from the list (you can choose discovery board instead and skip next step)
+5. Click new project and pick STM32F303VCT6 MCU from the list (you can choose discovery board instead and skip next step)
 
-6.Check PE15 pin and Select GPIO_Output. Next right click and type label (LED)
+6. Check PE15 pin and Select GPIO_Output. Next right click and type label (LED)
 
 In this guide I was using:
 * Fedora 22
