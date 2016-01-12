@@ -18,8 +18,8 @@ CubeMX is becoming quite useful tool for STM32 users. Here is quick guide how to
    ![Project screen](http://i63.tinypic.com/28bfblx.jpg)
 
    In this tutorial I will use STM32F3Discovery board (MB1035B) with STM32F303VCT6 chip.
+   ![](http://www.st.com/st-web-ui/static/active/en/fragment/product_related/rpn_information/board_photo/stm32f3discovery.jpg)
 
-   ![](http://www.st.com/st-web-   ui/static/active/en/fragment/product_related/rpn_information/board_photo/stm32f3discovery.jpg)
 
 5. Click new project and pick STM32F303VCT6 MCU from the list (you can choose discovery board instead and skip next step)
 
