@@ -23,9 +23,9 @@ CubeMX is becoming quite useful tool for STM32 users. Here is quick guide how to
 
 5. Click new project and pick STM32F303VCT6 MCU from the list (you can choose discovery board instead and skip next step)
 
-6. Check PE15 pin and Select GPIO_Output. Next right click and type label (LED)
+6. Check PE15 pin and Select GPIO_Output. Next right click and type label (e.g.LED)
 
-In this guide I was using:
+In this tutorial I was using:
 * Fedora 22
-* openjdk version "1.8.0_60"
+* openjdk 1.8.0_60
 * Python 2.7.10
